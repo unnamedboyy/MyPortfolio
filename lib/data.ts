@@ -120,21 +120,21 @@ export const projectsData = [
     title: "Avasara",
     description:
       "Avasara is an online thrift store aimed at promoting sustainable living and awareness of fashion waste in Indonesia. I worked as both UI/UX Designer and Frontend Developer, collaborating with two teammates to build the site using React in just three days.",
-    tags: ["Laravel", "React", "Tailwind", "Figma"],
+    tags: ["PHP", "Laravel", "React", "PostgreSQL", "Tailwind", "Figma"],
     imageUrl: avasara,
   },
   {
     title: "Reusemart",
     description:
       "ReUseMart is a platform that promotes a reuse culture by connecting donors, sellers, and buyers of secondhand goods. I worked as both UI/UX Designer and Fullstack Developer, collaborating with two teammates to build the site using Laravel fullstack.",
-    tags: ["Laravel", "MySQL", "Tailwind", "Figma"],
+    tags: ["PHP", "Laravel", "MySQL", "Tailwind", "Figma"],
     imageUrl: reusemart,
   },
   {
     title: "BaratieResto",
     description:
       "BaratieResto is a restaurant management system built with Laravel fullstack. I developed the platform and designed the UI in collaboration with one teammate to simplify ordering and staff operations.",
-    tags: ["Laravel", "React", "MySQL", "Tailwind", "Figma"],
+    tags: ["PHP", "Laravel", "React", "MySQL", "Tailwind", "Figma"],
     imageUrl: baratie,
   },
   {
@@ -148,7 +148,7 @@ export const projectsData = [
     title: "Pandanara",
     description:
       "Pandanara is a catalog and ordering web application designed for a local MSME snack and bakery business. It allows customers to browse traditional snack platters, savory treats, and bakery items with a seamless online ordering experience.",
-    tags: ["Next.js", "React", "Tailwind", "Figma"],
+    tags: ["Next.js", "React", "Tailwind", "Figma", "Supabase"],
     imageUrl: pandanara,
   },
 ] as const;
@@ -161,10 +161,12 @@ export const skillsData = [
   "Laravel",
   "React",
   "Next.js",
+  "Node.js",
   "Git",
   "Tailwind",
   "MySQL",
   "PostgreSQL",
+  "MongoDB",
   "Python",
   "C",
   "C++",
